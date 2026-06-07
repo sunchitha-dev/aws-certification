@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased flex flex-col min-h-screen;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #E4D4C4;
+    color: #2F3437;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #BFE3DE; }
+  ::-webkit-scrollbar-thumb { background: #6FB6B3; border-radius: 4px; }
+  ::-webkit-scrollbar-thumb:hover { background: #005E63; }
+
+  /* Glass panel — teal tint */
+  .glass-panel {
+    background: rgba(0, 94, 99, 0.06);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(0, 94, 99, 0.15);
+  }
+
+  /* Card base */
+  .teal-card {
+    background: #F7F7F5;
+    border: 1px solid rgba(0, 94, 99, 0.12);
+    box-shadow: 0 4px 24px rgba(47, 52, 55, 0.08);
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    background: linear-gradient(135deg, #005E63, #6FB6B3);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .gradient-text-gold {
+    background: linear-gradient(135deg, #E4BC63, #c89a3f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Animate on scroll utility */
+  .animate-fade-in { animation: fadeIn 0.5s ease-out forwards; }
+  .animate-fade-in-up { animation: fadeInUp 0.6s ease-out forwards; }
+
+  /* Hexagon clip */
+  .hex-clip {
+    clip-path: polygon(50% 0%, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%);
+  }
+
+  /* Dashed connector line */
+  .connector-line {
+    border-top: 2px dashed rgba(0, 94, 99, 0.35);
+  }
+}
